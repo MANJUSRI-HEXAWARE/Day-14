@@ -1,0 +1,45 @@
+TASK 1 - INVENTORY OPERATIONS
+Added 6 products
+Search: P101 | Mouse | Electronics | Stock: 20
+Updated: P101 | Mouse | Electronics | Stock: 20
+Removed: P106 | Tea | Grocery | Stock: 12
+Low-stock products:
+P103 | Monitor | Electronics | Stock: 3
+P105 | Sugar | Grocery | Stock: 5
+
+TASK 2 - SORTING AND TOTAL ORDERING
+P102 | Keyboard | Electronics | Stock: 20
+P101 | Mouse | Electronics | Stock: 20
+P103 | Monitor | Electronics | Stock: 3
+P104 | Rice | Grocery | Stock: 30
+P105 | Sugar | Grocery | Stock: 5
+First <= second: True
+Second > first: True
+Natural sorting matches tuple-key sorting: True
+
+TASK 3 - LAST 10 STOCK MOVEMENTS
+ADD P103: +3
+ADD P104: +30
+ADD P105: +5
+ADD P106: +12
+UPDATE P101: 20 -> 25 (+5)
+UPDATE P101: 25 -> 22 (-3)
+UPDATE P101: 22 -> 18 (-4)
+UPDATE P101: 18 -> 21 (+3)
+UPDATE P101: 21 -> 20 (-1)
+REMOVE P106: -12
+Log size: 10
+
+TASK 4 - GENERIC REPOSITORY
+Product: P101 | Mouse | Electronics | Stock: 20
+Updated supplier: S102 | Fresh Foods Ltd
+Removed supplier: S101 | Tech Supplies
+Remaining suppliers: 1
+
+TASK 5 - INTEGER CACHING
+100 == 100: True
+100 is 100: True
+1000 == 1000: True
+1000 is 1000: False
+== compares values; is compares object identity.
+Integer caching depends on the Python implementation.

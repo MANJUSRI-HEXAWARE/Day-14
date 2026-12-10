@@ -1,0 +1,28 @@
+SET 2 - RETAIL INVENTORY MANAGER
+
+Task 1 - Dictionary (dict)
+SKU is the unique key and Product is the value. A dictionary provides
+average O(1) lookup, insertion, update and deletion. Low-stock listing
+scans the products in O(n) time. Stock at or below the reorder level
+is considered low. Updates set the new absolute stock quantity.
+
+Task 2 - Tuple key and total_ordering
+(category, -quantity, name) sorts category and name ascending and
+quantity descending. Python sorting is O(n log n) in the worst case.
+Product defines __eq__ and __lt__; total_ordering supplies the other
+ordering methods. Equality here means equal sorting keys, not equal SKUs.
+
+Task 3 - deque(maxlen=10)
+A bounded deque automatically discards the oldest entry when full.
+Appending takes O(1) time. Add, update and remove operations are logged.
+
+Task 4 - Generic Repository[T]
+TypeVar and Generic allow one repository class to work with Product and
+Supplier. A dictionary stores objects by unique key. Type hints support
+static type checking; they do not enforce types at runtime.
+
+Task 5 - Integer caching
+No collection is required. == compares values and is compares identity.
+CPython normally caches integers from -5 to 256. Larger integers created
+separately may be different objects. int() on strings avoids constant
+folding in this demonstration. Never rely on integer identity for equality.
