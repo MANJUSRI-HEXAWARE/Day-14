@@ -1,0 +1,155 @@
+SUPPORT TICKET QUEUE
+Input tickets: 30
+ID    User       Priority  Created time         Category     Status       Summary
+---------------------------------------------------------------------------------------------------------
+125   Asha       3         2026-12-10 11:00:00  Account      Open         Login failed
+126   Kiran      4         2026-12-10 11:01:00  Software     Open         App crashes
+127   Ravi       4         2026-12-10 11:02:00  Software     Resolved     Update failed
+128   Arun       5         2026-12-10 11:03:00  Account      Open         Password reset
+129   Divya      2         2026-12-10 11:04:00  Hardware     Open         Printer offline
+130   Meena      3         2026-12-10 11:05:00  Hardware     Resolved     Keyboard broken
+124   Kiran      4         2026-12-10 09:55:00  Software     In Progress  Update failed
+123   Meena      3         2026-12-10 09:55:00  Hardware     Resolved     Keyboard broken
+122   Ravi       1         2026-12-10 09:50:00  Network      Open         VPN failed
+121   Asha       5         2026-12-10 09:50:00  Account      In Progress  Password reset
+120   Arun       4         2026-12-10 09:45:00  Software     Resolved     App crashes
+119   Divya      2         2026-12-10 09:45:00  Hardware     Open         Printer offline
+118   Kiran      5         2026-12-10 09:40:00  Network      In Progress  Slow internet
+117   Meena      3         2026-12-10 09:40:00  Account      Resolved     Login failed
+116   Meena      4         2026-12-10 09:35:00  Software     Open         Update failed
+115   Ravi       3         2026-12-10 09:35:00  Hardware     In Progress  Keyboard broken
+114   Asha       1         2026-12-10 09:30:00  Network      Resolved     VPN failed
+113   Arun       5         2026-12-10 09:30:00  Account      Open         Password reset
+112   Divya      4         2026-12-10 09:25:00  Software     In Progress  App crashes
+111   Kiran      2         2026-12-10 09:25:00  Hardware     Resolved     Printer offline
+110   Meena      5         2026-12-10 09:20:00  Network      Open         Slow internet
+109   Ravi       3         2026-12-10 09:20:00  Account      In Progress  Login failed
+108   Ravi       4         2026-12-10 09:15:00  Software     Resolved     Update failed
+107   Asha       3         2026-12-10 09:15:00  Hardware     Open         Keyboard broken
+106   Arun       1         2026-12-10 09:10:00  Network      In Progress  VPN failed
+105   Divya      5         2026-12-10 09:10:00  Account      Resolved     Password reset
+104   Kiran      4         2026-12-10 09:05:00  Software     Open         App crashes
+103   Meena      2         2026-12-10 09:05:00  Hardware     In Progress  Printer offline
+102   Ravi       3         2026-12-10 09:00:00  Network      Resolved     Slow internet
+101   Asha       3         2026-12-10 09:00:00  Account      Open         Login failed
+
+TASK 1 - REMOVE DUPLICATES
+Removed ticket numbers: [125, 126, 127, 128, 129, 130]
+Remaining tickets: 24
+ID    User       Priority  Created time         Category     Status       Summary
+---------------------------------------------------------------------------------------------------------
+101   Asha       3         2026-12-10 09:00:00  Account      Open         Login failed
+102   Ravi       3         2026-12-10 09:00:00  Network      Resolved     Slow internet
+103   Meena      2         2026-12-10 09:05:00  Hardware     In Progress  Printer offline
+104   Kiran      4         2026-12-10 09:05:00  Software     Open         App crashes
+105   Divya      5         2026-12-10 09:10:00  Account      Resolved     Password reset
+106   Arun       1         2026-12-10 09:10:00  Network      In Progress  VPN failed
+107   Asha       3         2026-12-10 09:15:00  Hardware     Open         Keyboard broken
+108   Ravi       4         2026-12-10 09:15:00  Software     Resolved     Update failed
+109   Ravi       3         2026-12-10 09:20:00  Account      In Progress  Login failed
+110   Meena      5         2026-12-10 09:20:00  Network      Open         Slow internet
+111   Kiran      2         2026-12-10 09:25:00  Hardware     Resolved     Printer offline
+112   Divya      4         2026-12-10 09:25:00  Software     In Progress  App crashes
+113   Arun       5         2026-12-10 09:30:00  Account      Open         Password reset
+114   Asha       1         2026-12-10 09:30:00  Network      Resolved     VPN failed
+115   Ravi       3         2026-12-10 09:35:00  Hardware     In Progress  Keyboard broken
+116   Meena      4         2026-12-10 09:35:00  Software     Open         Update failed
+117   Meena      3         2026-12-10 09:40:00  Account      Resolved     Login failed
+118   Kiran      5         2026-12-10 09:40:00  Network      In Progress  Slow internet
+119   Divya      2         2026-12-10 09:45:00  Hardware     Open         Printer offline
+120   Arun       4         2026-12-10 09:45:00  Software     Resolved     App crashes
+121   Asha       5         2026-12-10 09:50:00  Account      In Progress  Password reset
+122   Ravi       1         2026-12-10 09:50:00  Network      Open         VPN failed
+123   Meena      3         2026-12-10 09:55:00  Hardware     Resolved     Keyboard broken
+124   Kiran      4         2026-12-10 09:55:00  Software     In Progress  Update failed
+
+TASK 2 - SORT TICKETS
+ID    User       Priority  Created time         Category     Status       Summary
+---------------------------------------------------------------------------------------------------------
+105   Divya      5         2026-12-10 09:10:00  Account      Resolved     Password reset
+110   Meena      5         2026-12-10 09:20:00  Network      Open         Slow internet
+113   Arun       5         2026-12-10 09:30:00  Account      Open         Password reset
+118   Kiran      5         2026-12-10 09:40:00  Network      In Progress  Slow internet
+121   Asha       5         2026-12-10 09:50:00  Account      In Progress  Password reset
+104   Kiran      4         2026-12-10 09:05:00  Software     Open         App crashes
+108   Ravi       4         2026-12-10 09:15:00  Software     Resolved     Update failed
+112   Divya      4         2026-12-10 09:25:00  Software     In Progress  App crashes
+116   Meena      4         2026-12-10 09:35:00  Software     Open         Update failed
+120   Arun       4         2026-12-10 09:45:00  Software     Resolved     App crashes
+124   Kiran      4         2026-12-10 09:55:00  Software     In Progress  Update failed
+101   Asha       3         2026-12-10 09:00:00  Account      Open         Login failed
+102   Ravi       3         2026-12-10 09:00:00  Network      Resolved     Slow internet
+107   Asha       3         2026-12-10 09:15:00  Hardware     Open         Keyboard broken
+109   Ravi       3         2026-12-10 09:20:00  Account      In Progress  Login failed
+115   Ravi       3         2026-12-10 09:35:00  Hardware     In Progress  Keyboard broken
+117   Meena      3         2026-12-10 09:40:00  Account      Resolved     Login failed
+123   Meena      3         2026-12-10 09:55:00  Hardware     Resolved     Keyboard broken
+103   Meena      2         2026-12-10 09:05:00  Hardware     In Progress  Printer offline
+111   Kiran      2         2026-12-10 09:25:00  Hardware     Resolved     Printer offline
+119   Divya      2         2026-12-10 09:45:00  Hardware     Open         Printer offline
+106   Arun       1         2026-12-10 09:10:00  Network      In Progress  VPN failed
+114   Asha       1         2026-12-10 09:30:00  Network      Resolved     VPN failed
+122   Ravi       1         2026-12-10 09:50:00  Network      Open         VPN failed
+
+TASK 3 - PRIORITY QUEUE SERVICE ORDER
+ID    User       Priority  Created time         Category     Status       Summary
+---------------------------------------------------------------------------------------------------------
+105   Divya      5         2026-12-10 09:10:00  Account      Resolved     Password reset
+110   Meena      5         2026-12-10 09:20:00  Network      Open         Slow internet
+113   Arun       5         2026-12-10 09:30:00  Account      Open         Password reset
+118   Kiran      5         2026-12-10 09:40:00  Network      In Progress  Slow internet
+121   Asha       5         2026-12-10 09:50:00  Account      In Progress  Password reset
+104   Kiran      4         2026-12-10 09:05:00  Software     Open         App crashes
+108   Ravi       4         2026-12-10 09:15:00  Software     Resolved     Update failed
+112   Divya      4         2026-12-10 09:25:00  Software     In Progress  App crashes
+116   Meena      4         2026-12-10 09:35:00  Software     Open         Update failed
+120   Arun       4         2026-12-10 09:45:00  Software     Resolved     App crashes
+124   Kiran      4         2026-12-10 09:55:00  Software     In Progress  Update failed
+101   Asha       3         2026-12-10 09:00:00  Account      Open         Login failed
+102   Ravi       3         2026-12-10 09:00:00  Network      Resolved     Slow internet
+107   Asha       3         2026-12-10 09:15:00  Hardware     Open         Keyboard broken
+109   Ravi       3         2026-12-10 09:20:00  Account      In Progress  Login failed
+115   Ravi       3         2026-12-10 09:35:00  Hardware     In Progress  Keyboard broken
+117   Meena      3         2026-12-10 09:40:00  Account      Resolved     Login failed
+123   Meena      3         2026-12-10 09:55:00  Hardware     Resolved     Keyboard broken
+103   Meena      2         2026-12-10 09:05:00  Hardware     In Progress  Printer offline
+111   Kiran      2         2026-12-10 09:25:00  Hardware     Resolved     Printer offline
+119   Divya      2         2026-12-10 09:45:00  Hardware     Open         Printer offline
+106   Arun       1         2026-12-10 09:10:00  Network      In Progress  VPN failed
+114   Asha       1         2026-12-10 09:30:00  Network      Resolved     VPN failed
+122   Ravi       1         2026-12-10 09:50:00  Network      Open         VPN failed
+
+TASK 4 - CATEGORY AND USER REPORT
+Tickets per category:
+Account: 6
+Hardware: 6
+Network: 6
+Software: 6
+Tickets per user:
+Arun: 3
+Asha: 4
+Divya: 3
+Kiran: 4
+Meena: 5
+Ravi: 5
+
+TASK 5 - UNRESOLVED TICKETS
+ID    User       Priority  Created time         Category     Status       Summary
+---------------------------------------------------------------------------------------------------------
+110   Meena      5         2026-12-10 09:20:00  Network      Open         Slow internet
+113   Arun       5         2026-12-10 09:30:00  Account      Open         Password reset
+118   Kiran      5         2026-12-10 09:40:00  Network      In Progress  Slow internet
+121   Asha       5         2026-12-10 09:50:00  Account      In Progress  Password reset
+104   Kiran      4         2026-12-10 09:05:00  Software     Open         App crashes
+112   Divya      4         2026-12-10 09:25:00  Software     In Progress  App crashes
+116   Meena      4         2026-12-10 09:35:00  Software     Open         Update failed
+124   Kiran      4         2026-12-10 09:55:00  Software     In Progress  Update failed
+101   Asha       3         2026-12-10 09:00:00  Account      Open         Login failed
+107   Asha       3         2026-12-10 09:15:00  Hardware     Open         Keyboard broken
+109   Ravi       3         2026-12-10 09:20:00  Account      In Progress  Login failed
+115   Ravi       3         2026-12-10 09:35:00  Hardware     In Progress  Keyboard broken
+103   Meena      2         2026-12-10 09:05:00  Hardware     In Progress  Printer offline
+119   Divya      2         2026-12-10 09:45:00  Hardware     Open         Printer offline
+106   Arun       1         2026-12-10 09:10:00  Network      In Progress  VPN failed
+122   Ravi       1         2026-12-10 09:50:00  Network      Open         VPN failed
+Total unresolved: 16

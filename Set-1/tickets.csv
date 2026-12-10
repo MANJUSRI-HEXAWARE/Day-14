@@ -1,0 +1,31 @@
+ticket_number,user,summary,priority,created_time,category,status
+125,Asha,Login failed,3,2026-12-10 11:00:00,Account,Open
+126,Kiran,App crashes,4,2026-12-10 11:01:00,Software,Open
+127,Ravi,Update failed,4,2026-12-10 11:02:00,Software,Resolved
+128,Arun,Password reset,5,2026-12-10 11:03:00,Account,Open
+129,Divya,Printer offline,2,2026-12-10 11:04:00,Hardware,Open
+130,Meena,Keyboard broken,3,2026-12-10 11:05:00,Hardware,Resolved
+124,Kiran,Update failed,4,2026-12-10 09:55:00,Software,In Progress
+123,Meena,Keyboard broken,3,2026-12-10 09:55:00,Hardware,Resolved
+122,Ravi,VPN failed,1,2026-12-10 09:50:00,Network,Open
+121,Asha,Password reset,5,2026-12-10 09:50:00,Account,In Progress
+120,Arun,App crashes,4,2026-12-10 09:45:00,Software,Resolved
+119,Divya,Printer offline,2,2026-12-10 09:45:00,Hardware,Open
+118,Kiran,Slow internet,5,2026-12-10 09:40:00,Network,In Progress
+117,Meena,Login failed,3,2026-12-10 09:40:00,Account,Resolved
+116,Meena,Update failed,4,2026-12-10 09:35:00,Software,Open
+115,Ravi,Keyboard broken,3,2026-12-10 09:35:00,Hardware,In Progress
+114,Asha,VPN failed,1,2026-12-10 09:30:00,Network,Resolved
+113,Arun,Password reset,5,2026-12-10 09:30:00,Account,Open
+112,Divya,App crashes,4,2026-12-10 09:25:00,Software,In Progress
+111,Kiran,Printer offline,2,2026-12-10 09:25:00,Hardware,Resolved
+110,Meena,Slow internet,5,2026-12-10 09:20:00,Network,Open
+109,Ravi,Login failed,3,2026-12-10 09:20:00,Account,In Progress
+108,Ravi,Update failed,4,2026-12-10 09:15:00,Software,Resolved
+107,Asha,Keyboard broken,3,2026-12-10 09:15:00,Hardware,Open
+106,Arun,VPN failed,1,2026-12-10 09:10:00,Network,In Progress
+105,Divya,Password reset,5,2026-12-10 09:10:00,Account,Resolved
+104,Kiran,App crashes,4,2026-12-10 09:05:00,Software,Open
+103,Meena,Printer offline,2,2026-12-10 09:05:00,Hardware,In Progress
+102,Ravi,Slow internet,3,2026-12-10 09:00:00,Network,Resolved
+101,Asha,Login failed,3,2026-12-10 09:00:00,Account,Open
