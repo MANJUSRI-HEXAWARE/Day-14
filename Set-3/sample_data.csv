@@ -1,0 +1,13 @@
+learner_id,name,course,seniority,registered_at,score,completed
+L01,Asha,Python,2,2026-12-01 09:00,85,Basics
+L02,Ravi,Python,3,2026-12-01 10:00,90,Basics
+L03,Meena,Python,3,2026-12-01 08:00,92,Basics
+L04,Kiran,Python,1,2026-12-01 07:00,78,Basics
+L05,Divya,Python,4,2026-12-01 06:00,95,
+L06,Arun,Data Science,2,2026-12-01 09:00,88,Python;Statistics
+L07,Priya,Data Science,3,2026-12-01 10:00,94,Python;Statistics
+L08,Vijay,Data Science,3,2026-12-01 08:00,94,Python;Statistics
+L09,Nila,Data Science,1,2026-12-01 07:00,80,Python;Statistics
+L10,Sam,Data Science,4,2026-12-01 06:00,96,Python
+L01,Asha,Python,2,2026-12-02 09:00,85,Basics
+L07,Priya,Data Science,3,2026-12-02 10:00,94,Python;Statistics

@@ -1,0 +1,48 @@
+TASK 1 - Priority waitlist (eligible, unique registrations)
+Python: 3 available seats
+  Promoted: Meena | seniority=3 | 2026-12-01 08:00
+  Promoted: Ravi | seniority=3 | 2026-12-01 10:00
+  Promoted: Asha | seniority=2 | 2026-12-01 09:00
+  Remaining waitlist: Kiran
+Data Science: 3 available seats
+  Promoted: Vijay | seniority=3 | 2026-12-01 08:00
+  Promoted: Priya | seniority=3 | 2026-12-01 10:00
+  Promoted: Arun | seniority=2 | 2026-12-01 09:00
+  Remaining waitlist: Nila
+
+TASK 2 - Duplicate removal
+Original: 12 | Unique: 10 | Removed: 2
+
+TASK 3 - Sorting final roster
+Key function
+  Data Science | 94 | Priya
+  Data Science | 94 | Vijay
+  Data Science | 88 | Arun
+  Python | 92 | Meena
+  Python | 90 | Ravi
+  Python | 85 | Asha
+total_ordering
+  Data Science | 94 | Priya
+  Data Science | 94 | Vijay
+  Data Science | 88 | Arun
+  Python | 92 | Meena
+  Python | 90 | Ravi
+  Python | 85 | Asha
+Same order: True
+
+TASK 4 - Generator batches
+Batch 1: Priya, Vijay
+Batch 2: Arun, Meena
+Batch 3: Ravi, Asha
+
+TASK 5 - Prerequisite eligibility
+Divya (Python): Not eligible; missing Basics
+Sam (Data Science): Not eligible; missing Statistics
+Kiran (Python): Eligible
+Nila (Data Science): Eligible
+Meena (Python): Eligible
+Vijay (Data Science): Eligible
+Asha (Python): Eligible
+Arun (Data Science): Eligible
+Ravi (Python): Eligible
+Priya (Data Science): Eligible
